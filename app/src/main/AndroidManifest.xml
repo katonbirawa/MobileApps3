@@ -9,14 +9,20 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
 
+        <!-- Halaman Baru: Pilih Foto Profil (Launcher Pertama) -->
         <activity
-            android:name=".CourseActivity"
+            android:name=".ImageActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Halaman Lama: Manajemen Mata Kuliah (Tidak Diubah) -->
+        <activity
+            android:name=".CourseActivity"
+            android:exported="false" />
 
     </application>
 

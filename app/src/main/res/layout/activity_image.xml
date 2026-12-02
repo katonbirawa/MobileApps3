@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Profil Mahasiswa"
+            android:textColor="#212121"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="Pilih foto profil menggunakan Scoped Storage (SAF)"
+            android:textColor="#616161"
+            android:textSize="13sp" />
+
+        <!-- Card Bingkai Foto Profil -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_marginTop="28dp"
+            android:layout_marginBottom="20dp"
+            app:cardCornerRadius="125dp"
+            app:cardElevation="4dp"
+            app:strokeColor="#3F51B5"
+            app:strokeWidth="3dp">
+
+            <ImageView
+                android:id="@+id/imageView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#E0E0E0"
+                android:contentDescription="Foto Profil"
+                android:scaleType="centerCrop" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Tombol Wajib Modul: Pilih Foto Profil -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSelectImage"
+            android:layout_width="wrap_content"
+            android:layout_height="52dp"
+            android:paddingHorizontal="24dp"
+            android:text="Pilih Foto Profil"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:cornerRadius="26dp" />
+
+        <!-- Garis Pemisah -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginVertical="28dp"
+            android:background="#E0E0E0" />
+
+        <!-- Tombol Lanjut ke Tampilan Lama (CourseActivity) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnToCourse"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Lanjut ke Manajemen Mata Kuliah"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:cornerRadius="12dp"
+            app:strokeColor="#3F51B5" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
