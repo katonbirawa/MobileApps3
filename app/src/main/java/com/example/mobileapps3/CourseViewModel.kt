@@ -1,9 +1,9 @@
-package com.example.mobileadvapp
+package com.example.mobileapps3
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.mobileapps3.AppDatabase
+import com.example.mobileadvapp.Course
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.launch
 
@@ -17,5 +17,16 @@ class CourseViewModel(application: Application) : AndroidViewModel(application) 
             courseDao.insertCourse(course)
         }
     }
-}
 
+    fun updateCourse(course: Course) {
+        viewModelScope.launch {
+            courseDao.updateCourse(course)
+        }
+    }
+
+    fun deleteCourse(course: Course) {
+        viewModelScope.launch {
+            courseDao.deleteCourse(course)
+        }
+    }
+}
