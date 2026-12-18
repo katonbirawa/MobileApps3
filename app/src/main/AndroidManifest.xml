@@ -24,6 +24,11 @@
             android:name=".CourseActivity"
             android:exported="false" />
 
+        <!-- Halaman Baru: Simulasi Coroutines & Flow (Bab 11) -->
+        <activity
+            android:name=".AsyncActivity"
+            android:exported="true" />
+
     </application>
 
 </manifest>
