@@ -29,6 +29,11 @@
             android:name=".AsyncActivity"
             android:exported="true" />
 
+        <!-- Halaman Baru: Background Tasks Scheduling (Bab 12) -->
+        <activity
+            android:name=".WorkerActivity"
+            android:exported="true" />
+
     </application>
 
 </manifest>

@@ -50,6 +50,8 @@ dependencies {
     implementation("androidx.activity:activity-ktx:1.9.0")
     implementation("androidx.constraintlayout:constraintlayout:2.1.4")
     implementation("androidx.datastore:datastore-preferences:1.1.1")
+    // WorkManager Kotlin + Coroutines (Bab 12)
+    implementation("androidx.work:work-runtime-ktx:2.9.0")
 
     // Room Database
     val roomVersion = "2.6.1"
